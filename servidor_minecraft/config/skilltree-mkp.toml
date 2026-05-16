@@ -1,0 +1,37 @@
+
+["READ THE COMMENTS THEY EXPLAIN EVERYTHING, CREATE A POST IN MY DISCORD FOR QUESTIONS/ASSISTANCE (LINK CAN BE FOUND ON THE MOD PAGE)"]
+	#the number of points to give the player upon joining a world for the first time (any number)
+	DefaultPoints = 0.0
+	#whether to reset the current progress when you die
+	ResetOnDeath = false
+
+[RampUp]
+
+	[RampUp.Booleans]
+		#if true, the damage needed to get the set amount of points will go up every time you get points
+		RampUp = true
+		#if set to true, the needed damage will be multiplied instead of having a fixed number added to it
+		RampUpMultiply = false
+		#if true, the amount of damage added (or the multiplier) will be multiplied instead of increased 
+		RampUpSquared = false
+
+	[RampUp.Floats]
+		#what is the default amount of damage needed to get points (will stay to what you set if RampUp is false)
+		MinRampUpValue = 100.0
+		#when will the rampup stop (any number from 0 to 1E9)
+		MaxRampUpValue = 1.0E9
+		#the value that RampUp uses, if RampUpMultiply is set to false then it will be added to the damage needed and if it's set to true the damage needed will be multiplied by this value (any number)
+		RampUpDamage = 10.0
+		#if RampUpSquared is set to true, then RampupDamage will be increased by this number each time
+		RampUpSquaredDamage = 10.0
+
+[OtherSettings]
+	#the amount of points given each time you deal the needed amount of damage (any number)
+	Points = 1.0
+	#add mobs to this followed by a multiplier to make them give you more or less damage when attacking them
+	MobMultipliers = ["minecraft:creeper", "1"]
+
+[Debug]
+	#the mod will send messages for everything it does so you can see what goes wrong if there's a bug
+	Debug = false
+
